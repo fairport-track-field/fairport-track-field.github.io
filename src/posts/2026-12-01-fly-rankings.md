@@ -4,7 +4,7 @@ date: 2026-12-01
 author: Fairport Track & Field
 ---
 
-Each athlete's fastest 10-yard fly from our latest testing, ranked. MPH is the average speed through the 10 yards.
+Each athlete's fastest 10-yard fly from testing on Tuesday, December 1, 2026, ranked. MPH is the average speed through the 10 yards.
 
 ## Girls
 
