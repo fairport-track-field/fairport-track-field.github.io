@@ -4,7 +4,7 @@ date: 2026-12-05
 author: Fairport Track & Field
 ---
 
-Our first meet of the 2026–27 season, at Nazareth's Golisano Training Center: **135 PRs and first marks** across the team (46 PRs and 89 first marks in an event).
+Our first meet of the 2026–27 season, at Nazareth's Golisano Training Center: **134 PRs and first marks** across the team (46 PRs and 88 first marks in an event).
 
 ## Highlights
 
@@ -23,7 +23,7 @@ See the full lists on the [Top 10 page](/top-10/).
 
 ## Full Fairport results
 
-**PR** = faster or farther than the athlete's previous best (boys: 2024–25 and 2025–26 seasons; girls: 2025–26 season). **1st** = the athlete's first mark in that event. Places are overall places in the meet. Official results are on [Yen Timing](https://results.yentiming.com/2027/indoor/12-05-26-MCPSAC-Nazareth.htm).
+**PR** = faster or farther than the athlete's previous best from the 2024–25 and 2025–26 seasons. **1st** = the athlete's first mark in that event. Places are overall places in the meet. Official results are on [Yen Timing](https://results.yentiming.com/2027/indoor/12-05-26-MCPSAC-Nazareth.htm).
 
 ## Girls
 
@@ -36,7 +36,7 @@ See the full lists on the [Top 10 page](/top-10/).
 | 4 | Gabby Rause | 7.49 |  |
 | 6 | Ty'Nique Edmunds | 7.59 | **PR** |
 | 16 | Riley Vavrick | 8.02 | **PR** |
-| 17 | Gabby Fiorito | 8.05 | **PR** |
+| 17 | Gabby Fiorito | 8.05 |  |
 | 18 | Libby Klingensmith | 8.18 |  |
 | 25 | Jami Brown | 8.40 | 1st |
 | 26 | Tessa Harrington | 8.41 | 1st |
@@ -70,7 +70,7 @@ See the full lists on the [Top 10 page](/top-10/).
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Gabby Rause | 42.18 | 1st |
+| 1 | Gabby Rause | 42.18 | **PR** |
 | 2 | Brenna Goss | 42.32 |  |
 | 5 | Riley Vavrick | 44.41 | **PR** |
 | 6 | Ty'Nique Edmunds | 44.50 |  |
