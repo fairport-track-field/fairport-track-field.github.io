@@ -4,7 +4,7 @@ date: 2026-12-05
 author: Fairport Track & Field
 ---
 
-Our first meet of the 2026–27 season, at Nazareth's Golisano Training Center: **136 PRs and first marks** across the team (45 PRs and 91 first marks in an event).
+Our first meet of the 2026–27 season, at Nazareth's Golisano Training Center: **135 PRs and first marks** across the team (46 PRs and 89 first marks in an event).
 
 ## Highlights
 
@@ -23,7 +23,7 @@ See the full lists on the [Top 10 page](/top-10/).
 
 ## Full Fairport results
 
-**PR** = faster or farther than the athlete's best from last season. **1st** = the athlete's first mark in that event. Places are overall places in the meet. Official results are on [Yen Timing](https://results.yentiming.com/2027/indoor/12-05-26-MCPSAC-Nazareth.htm).
+**PR** = faster or farther than the athlete's previous best (boys: 2024–25 and 2025–26 seasons; girls: 2025–26 season). **1st** = the athlete's first mark in that event. Places are overall places in the meet. Official results are on [Yen Timing](https://results.yentiming.com/2027/indoor/12-05-26-MCPSAC-Nazareth.htm).
 
 ## Girls
 
@@ -253,7 +253,7 @@ See the full lists on the [Top 10 page](/top-10/).
 | 46 | Emmet Maidment-Foley | 42.98 | 1st |
 | 49 | Souksanh Sirimongkhoun | 43.21 |  |
 | 52 | Parker Reynolds | 43.56 | 1st |
-| 55 | Brandon Green | 44.19 | 1st |
+| 55 | Brandon Green | 44.19 | **PR** |
 | 60 | Zaven Reichman | 44.95 | 1st |
 | 62 | Trey Billett | 45.09 | 1st |
 | 65 | Brayden Warner | 45.43 | **PR** |
@@ -298,7 +298,7 @@ See the full lists on the [Top 10 page](/top-10/).
 | 13 | Vincent Teresi | 5:27.88 | **PR** |
 | 17 | Emmet Maidment-Foley | 5:36.49 | 1st |
 | 18 | Colin Hobbins | 5:38.22 | 1st |
-| 20 | Joseph Marafioti | 5:39.51 | 1st |
+| 20 | Joseph Marafioti | 5:39.51 |  |
 | 24 | Nicholas Rinefierd | 5:50.96 | 1st |
 | 25 | Nathan Pulcini | 5:57.16 | **PR** |
 | 26 | Shubhang Vaisravanath | 5:58.90 | 1st |
