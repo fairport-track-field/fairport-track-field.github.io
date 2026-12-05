@@ -4,11 +4,20 @@ date: 2026-12-05
 author: Fairport Track & Field
 ---
 
-One meet into the season, **28 athletes** have already hit a varsity standard: 20 girls and 8 boys, with 36 varsity marks between them from Saturday's meet at Nazareth.
+One meet into the season, **29 athletes** have already hit a varsity standard: 21 girls and 8 boys, with 38 varsity marks between them from Saturday's meet at Nazareth.
 
 These are the marks from MCPSAC @ Nazareth on December 5 that met our [varsity standards](/standards/). Every meet is another chance to get there.
 
-## Girls: 20 athletes, 26 varsity marks
+## Girls: 21 athletes, 28 varsity marks
+
+### Wheelchair 55m and 300m
+
+| Athlete | Mark |
+|---|---:|
+| Claire LaShomb, 55m | 12.76 (NYS record) |
+| Claire LaShomb, 300m | 53.37 (NYS record) |
+
+Claire counts as varsity in both events after setting two New York State records.
 
 ### 55m (varsity standard: 8.10)
 
