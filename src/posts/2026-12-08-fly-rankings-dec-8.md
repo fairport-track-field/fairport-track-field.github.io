@@ -1,10 +1,10 @@
 ---
-title: "10-yard fly rankings: December 7"
-date: 2026-12-07
+title: "10-yard fly rankings: December 8"
+date: 2026-12-08
 author: Fairport Track & Field
 ---
 
-Each athlete's fastest 10-yard fly from testing on Monday, December 7, 2026, ranked. Three flys with a 20-yard run-in, outside on the track in spikes (real feel 34°F). MPH is the average speed through the 10 yards.
+Each athlete's fastest 10-yard fly from testing on Tuesday, December 8, 2026, ranked. Three flys with a 20-yard run-in, outside on the track in spikes (real feel 34°F). MPH is the average speed through the 10 yards.
 
 ## Girls
 
