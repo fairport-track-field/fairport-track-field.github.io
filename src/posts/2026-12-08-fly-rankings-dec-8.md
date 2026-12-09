@@ -13,34 +13,33 @@ Each athlete's fastest 10-yard fly from testing on Tuesday, December 8, 2026, ra
 | 1 | Ty'Nique Edmunds | 1.136 **SB** | 18.0 |
 | 2 | Brenna Goss | 1.142 **SB** | 17.9 |
 | 3 | Gabby Rause | 1.143 | 17.9 |
-| 4 | Tessa Harrington | 1.169 **SB** | 17.5 |
-| 5 | MaKayla George | 1.181 | 17.3 |
-| 6 | Riley Vavrick | 1.198 **SB** | 17.1 |
-| 7 | Gabby Fiorito | 1.233 **SB** | 16.6 |
-| 7 | Zoey Cameron | 1.233 **SB** | 16.6 |
-| 9 | Brianna Shelters | 1.242 | 16.5 |
-| 10 | Courtney Leary | 1.248 | 16.4 |
-| 11 | Fiona Qamili | 1.252 **SB** | 16.3 |
-| 12 | Maddy Hobbs | 1.262 **SB** | 16.2 |
+| 4 | MaKayla George | 1.181 | 17.3 |
+| 5 | Riley Vavrick | 1.198 **SB** | 17.1 |
+| 6 | Gabby Fiorito | 1.233 **SB** | 16.6 |
+| 6 | Zoey Cameron | 1.233 **SB** | 16.6 |
+| 8 | Brianna Shelters | 1.242 | 16.5 |
+| 9 | Courtney Leary | 1.248 | 16.4 |
+| 10 | Fiona Qamili | 1.252 **SB** | 16.3 |
+| 11 | Maddy Hobbs | 1.262 **SB** | 16.2 |
+| 12 | Tessa Harrington | 1.268 **SB** | 16.1 |
 | 13 | Hannah Rusho | 1.269 | 16.1 |
 | 14 | Elise Weber | 1.270 **SB** | 16.1 |
 | 14 | Libby Klingensmith | 1.270 | 16.1 |
-| 16 | Thali Henderson | 1.271 **SB** | 16.1 |
-| 17 | Jordan Kardys | 1.281 **SB** | 16.0 |
-| 18 | Sarah Algahzi | 1.302 **SB** | 15.7 |
-| 19 | Lyla Stutz | 1.303 **SB** | 15.7 |
-| 20 | Jami Brown | 1.327 | 15.4 |
-| 21 | Eliana Purvis | 1.338 **SB** | 15.3 |
-| 22 | Claudtina Scott | 1.349 **SB** | 15.2 |
-| 23 | Madelyn Tobin | 1.352 **SB** | 15.1 |
-| 24 | Janiyah Brown | 1.356 **SB** | 15.1 |
-| 25 | Brianna Rando | 1.383 | 14.8 |
-| 26 | Miriam Newburge | 1.404 | 14.6 |
-| 27 | Lilah Dow | 1.441 | 14.2 |
-| 28 | Jenny Tran | 1.457 | 14.0 |
-| 29 | Nina Handley | 1.461 | 14.0 |
-| 30 | Brinn Castrechini | 1.487 | 13.8 |
-| 31 | Maiya McEntee | 1.535 **SB** | 13.3 |
+| 16 | Jordan Kardys | 1.281 **SB** | 16.0 |
+| 17 | Sarah Algahzi | 1.302 **SB** | 15.7 |
+| 18 | Lyla Stutz | 1.303 **SB** | 15.7 |
+| 19 | Jami Brown | 1.327 | 15.4 |
+| 20 | Eliana Purvis | 1.338 **SB** | 15.3 |
+| 21 | Claudtina Scott | 1.349 **SB** | 15.2 |
+| 22 | Madelyn Tobin | 1.352 **SB** | 15.1 |
+| 23 | Janiyah Brown | 1.356 **SB** | 15.1 |
+| 24 | Brianna Rando | 1.383 | 14.8 |
+| 25 | Miriam Newburge | 1.404 | 14.6 |
+| 26 | Lilah Dow | 1.441 | 14.2 |
+| 27 | Jenny Tran | 1.457 | 14.0 |
+| 28 | Nina Handley | 1.461 | 14.0 |
+| 29 | Brinn Castrechini | 1.487 | 13.8 |
+| 30 | Maiya McEntee | 1.535 **SB** | 13.3 |
 
 ## Boys
 
