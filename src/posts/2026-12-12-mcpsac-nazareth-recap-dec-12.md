@@ -168,8 +168,8 @@ See the full lists on the [Top 10 page](/top-10/).
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport A | 4:13.53 |  |
-| 4 | Fairport B | 4:43.64 |  |
+| 1 | Fairport A (Leary 64.25, LaPointe 64.49, Biehler 64.49, Blodgett 60.32) | 4:13.53 |  |
+| 4 | Fairport B (Bokiba 71.18, Kardys 74.16, Scott 69.61, Stutz 68.70) | 4:43.64 |  |
 
 ### High Jump
 
