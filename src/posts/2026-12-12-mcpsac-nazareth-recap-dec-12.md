@@ -10,6 +10,8 @@ Our second meet of the season, back at Nazareth: **136 PRs and first marks** acr
 
 **Claire LaShomb beat her own state record.** One week after setting the New York State record in the wheelchair 300m, the 8th grader went faster again: **52.28**, down from 53.37. She also won the wheelchair 55m (13.23) and raced her first wheelchair 600m (**1:46.17**).
 
+**Freshman school record:** the boys' 4x400 of Parson Ainsworth, Abe Justice, Carmine Ondik and Hayden Ruder ran **3:53.05**, a new Fairport freshman record.
+
 **Event wins:** Eliana Biehler (55m, 7.53), Brenna Goss (600m, 1:48.78), Ty'Nique Edmunds (55m hurdles, 8.68), Mallory Keller (1500m race walk, 8:06.49), Anthony Bowen (600m, 1:30.04), Patrick Rinefierd (1000m, 2:44.46), and the girls' 4x200 (1:46.12) and 4x400 (4:13.53) relays.
 
 **New on the all-time Top 10 lists:**
@@ -18,7 +20,7 @@ Our second meet of the season, back at Nazareth: **136 PRs and first marks** acr
 - **Lilli Edison**, pole vault: 8-6, up to #5
 - **Victoria Tronnes**, weight throw: 29-3, up to #8
 - **Hannah McGurk**, weight throw: 28-9, onto the list at #10
-- **Mallory Keller**, 1500m race walk: 8:06.49, onto the list at #8
+- **Girls 4x200** (MaKayla George, Gabby Rause, Ty'Nique Edmunds, Brenna Goss): 1:46.12, onto the list at #6
 - **Anthony Rause**, weight throw: 41-4, improving his #10 mark
 
 See the full lists on the [Top 10 page](/top-10/).
@@ -159,8 +161,8 @@ See the full lists on the [Top 10 page](/top-10/).
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport B | 1:46.12 |  |
-| 4 | Fairport A | 1:53.22 |  |
+| 1 | Fairport B (George 26.61, Rause 25.90, Edmunds 26.78, Goss 26.77) | 1:46.12 |  |
+| 4 | Fairport A (Wirth 29.91, Fiorito 27.89, Leary 27.91, Vavrick 28.50) | 1:53.22 |  |
 
 ### 4x400 Relay
 
@@ -367,7 +369,7 @@ See the full lists on the [Top 10 page](/top-10/).
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 3 | Fairport A | 3:53.05 |  |
+| 3 | Fairport A (Ainsworth 58.50, Justice 59.17, Ondik 56.74, Ruder 58.67) | 3:53.05 | **Freshman school record** |
 | 4 | Fairport B | 4:14.98 |  |
 
 ### High Jump
