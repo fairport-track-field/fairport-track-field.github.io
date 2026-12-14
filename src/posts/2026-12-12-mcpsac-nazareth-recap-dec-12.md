@@ -22,6 +22,7 @@ Our second meet of the season, back at Nazareth: **136 PRs and first marks** acr
 - **Hannah McGurk**, weight throw: 28-9, onto the list at #10
 - **Girls 4x200** (MaKayla George, Gabby Rause, Ty'Nique Edmunds, Brenna Goss): 1:46.12, onto the list at #6
 - **Anthony Rause**, weight throw: 41-4, improving his #10 mark
+- **Boys 4x200** (Nate Supersad, Austin Corwin, Anthony Bowen, Jared Mulley): 1:34.68, onto the list at #7
 
 See the full lists on the [Top 10 page](/top-10/).
 
@@ -362,7 +363,7 @@ See the full lists on the [Top 10 page](/top-10/).
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 3 | Fairport A | 1:34.68 |  |
+| 3 | Fairport A (Supersad 23.32, Corwin 24.23, Bowen 23.51, Mulley 23.62) | 1:34.68 |  |
 | 6 | Fairport B | 1:40.49 |  |
 
 ### 4x400 Relay
