@@ -4,7 +4,7 @@ date: 2026-12-16
 author: Fairport Track & Field
 ---
 
-Each athlete's fastest 10-yard fly from testing on Wednesday, December 16, 2026, ranked. Three flys with a 20-yard run-in, inside the school in flats (no spikes). MPH is the average speed through the 10 yards. Indoor times are not directly comparable to the track flys from earlier this month. **PR** = faster than the athlete's previous best 10-yard fly.
+Each athlete's fastest 10-yard fly from testing on Wednesday, December 16, 2026, ranked. Three flys with a 20-yard run-in, inside the school on a rubber mat, without spikes. MPH is the average speed through the 10 yards. Indoor times are not directly comparable to the track flys from earlier this month. **PR** = faster than the athlete's previous best 10-yard fly.
 
 ## Girls
 
