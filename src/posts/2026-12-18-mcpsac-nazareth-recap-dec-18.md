@@ -174,7 +174,7 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport A | 10:47.39 |  |
+| 1 | Fairport A (Denis 2:42.12, Monin 2:43.35, Willard 2:44.63, Birkland 2:37.31) | 10:47.39 |  |
 
 ### High Jump
 
