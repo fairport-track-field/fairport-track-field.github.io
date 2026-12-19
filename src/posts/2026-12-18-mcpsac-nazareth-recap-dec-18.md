@@ -10,7 +10,7 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 **Anthony Bowen moved up the all-time list.** His 300m PR of **36.21** (2nd overall) is now #5 in Fairport history. He also PR'd in the 55m (6.99).
 
-**The girls' 4x400 "B" won in 4:06.06**, the #7 time in school history.
+**The girls' 4x400 "B" won in 4:06.06**, the #7 time in school history: Gabby Rause (61.34), Brenna Goss (61.46), Eliana Biehler (61.02) and Riley Vavrick (62.25).
 
 **Fairport swept the girls' 1000m:** Katie Poligone won with a PR of **3:15.01**, 8th grader Evie LaPointe was 2nd in her first 1000m (3:16.31), and Caitlin McElroy was 3rd with a PR (3:24.68).
 
@@ -20,7 +20,7 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 **Event wins:** MaKayla George (55m, 7.28), Ty'Nique Edmunds (55m hurdles, 8.61), Katie Poligone (1000m, 3:15.01), Lilly Nelkin (pole vault, 11-0), Nate Supersad (55m, 6.58), the girls' 4x400 and 4x800, and the boys' 4x800 (8:36.19).
 
-**Top 10 lists:** Anthony Bowen's 300m moves up to #5. See the [Top 10 page](/top-10/).
+**Top 10 lists:** Anthony Bowen's 300m moves up to #5, and the girls' 4x400 (Gabby Rause, Brenna Goss, Eliana Biehler, Riley Vavrick) is now #7 all-time. See the [Top 10 page](/top-10/).
 
 ## Full Fairport results
 
@@ -160,15 +160,21 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 2 | Fairport B | 1:57.23 |  |
-| 5 | Fairport A | 2:02.41 |  |
+| 2 | Fairport B (Edmunds, Fiorito, Weber, Harrington) | 1:57.23 |  |
+| 5 | Fairport A (Stevens, J. Brown, C. Scott, Hobbs) | 2:02.41 |  |
 
 ### 4x400 Relay
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport B | 4:06.06 |  |
-| 4 | Fairport A | 4:55.85 |  |
+| 1 | Fairport B (Rause 61.34, Goss 61.46, Biehler 61.02, Vavrick 62.25) | 4:06.06 | #7 all-time |
+| 4 | Fairport A (George 63.89, Kardys 71.50, Rando 78.39, Tobin 82.08) | 4:55.85 |  |
+
+### 4x800 Relay
+
+| Place | Athlete | Mark | |
+|---:|---|---:|---|
+| 1 | Fairport A | 10:47.39 |  |
 
 ### High Jump
 
@@ -354,8 +360,8 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| — | Fairport A | DNF |  |
-| — | Fairport B | DQ |  |
+| — | Fairport A (Taggart 24.59, Bowen 23.78, Mulley, Supersad) | DNF |  |
+| — | Fairport B (Malcom, Deuel, Lloyd 26.20, Balsamo 25.10) | DQ |  |
 
 ### 4x400 Relay
 
@@ -363,6 +369,13 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 |---:|---|---:|---|
 | 3 | Fairport A | 3:54.07 |  |
 | 4 | Fairport B | 3:59.38 |  |
+
+### 4x800 Relay
+
+| Place | Athlete | Mark | |
+|---:|---|---:|---|
+| 1 | Fairport A | 8:36.19 |  |
+| 2 | Fairport B | 9:04.18 |  |
 
 ### High Jump
 
