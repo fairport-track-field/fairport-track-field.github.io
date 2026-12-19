@@ -20,7 +20,7 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 **Event wins:** MaKayla George (55m, 7.28), Ty'Nique Edmunds (55m hurdles, 8.61), Katie Poligone (1000m, 3:15.01), Lilly Nelkin (pole vault, 11-0), Nate Supersad (55m, 6.58), the girls' 4x400 and 4x800, and the boys' 4x800 (8:36.19).
 
-**Top 10 lists:** Anthony Bowen's 300m moves up to #5, and the girls' 4x400 (Gabby Rause, Riley Vavrick, Eliana Biehler, Brenna Goss) is now #7 all-time. See the [Top 10 page](/top-10/).
+**Top 10 lists:** Anthony Bowen's 300m moves up to #5, and the girls' 4x400 (Gabby Rause, Riley Vavrick, Eliana Biehler, Brenna Goss) is now #7 all-time. The boys' 4x800 (TJ Pasley, Jacob Pacer, Jake VanDeVoorde, Patrick Rinefierd) enters the list at #10. See the [Top 10 page](/top-10/).
 
 ## Full Fairport results
 
@@ -374,8 +374,8 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport A | 8:36.19 |  |
-| 2 | Fairport B | 9:04.18 |  |
+| 1 | Fairport A (Pasley 2:12.92, Pacer 2:06.12, VanDeVoorde 2:08.22, Rinefierd 2:08.95) | 8:36.19 | #10 all-time |
+| 2 | Fairport B (T. Ruder 2:09.28, H. Ruder 2:09.53, Maidment-Foley 2:16.35, Gorman 2:29.0) | 9:04.18 |  |
 
 ### High Jump
 
