@@ -10,7 +10,7 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 **Anthony Bowen moved up the all-time list.** His 300m PR of **36.21** (2nd overall) is now #5 in Fairport history. He also PR'd in the 55m (6.99).
 
-**The girls' 4x400 "B" won in 4:06.06**, the #7 time in school history: Gabby Rause (61.34), Brenna Goss (61.46), Eliana Biehler (61.02) and Riley Vavrick (62.25).
+**The girls' 4x400 "B" won in 4:06.06**, the #7 time in school history: Gabby Rause (61.34), Riley Vavrick (62.25), Eliana Biehler (61.02) and Brenna Goss (61.46).
 
 **Fairport swept the girls' 1000m:** Katie Poligone won with a PR of **3:15.01**, 8th grader Evie LaPointe was 2nd in her first 1000m (3:16.31), and Caitlin McElroy was 3rd with a PR (3:24.68).
 
@@ -20,7 +20,7 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 **Event wins:** MaKayla George (55m, 7.28), Ty'Nique Edmunds (55m hurdles, 8.61), Katie Poligone (1000m, 3:15.01), Lilly Nelkin (pole vault, 11-0), Nate Supersad (55m, 6.58), the girls' 4x400 and 4x800, and the boys' 4x800 (8:36.19).
 
-**Top 10 lists:** Anthony Bowen's 300m moves up to #5, and the girls' 4x400 (Gabby Rause, Brenna Goss, Eliana Biehler, Riley Vavrick) is now #7 all-time. See the [Top 10 page](/top-10/).
+**Top 10 lists:** Anthony Bowen's 300m moves up to #5, and the girls' 4x400 (Gabby Rause, Riley Vavrick, Eliana Biehler, Brenna Goss) is now #7 all-time. See the [Top 10 page](/top-10/).
 
 ## Full Fairport results
 
@@ -167,8 +167,8 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport B (Rause 61.34, Goss 61.46, Biehler 61.02, Vavrick 62.25) | 4:06.06 | #7 all-time |
-| 4 | Fairport A (George 63.89, Kardys 71.50, Rando 78.39, Tobin 82.08) | 4:55.85 |  |
+| 1 | Fairport B (Rause 61.34, Vavrick 62.25, Biehler 61.02, Goss 61.46) | 4:06.06 | #7 all-time |
+| 4 | Fairport A (Kardys 71.50, George 63.89, Rando 78.39, Tobin 82.08) | 4:55.85 |  |
 
 ### 4x800 Relay
 
@@ -367,8 +367,8 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 3 | Fairport A | 3:54.07 |  |
-| 4 | Fairport B | 3:59.38 |  |
+| 3 | Fairport A (Faber, Gerlach, Warner, Porray) | 3:54.07 |  |
+| 4 | Fairport B (Kurz 58.22, Reichman 61.99, Sirimongkhoun 60.02, King 59.15) | 3:59.38 |  |
 
 ### 4x800 Relay
 
