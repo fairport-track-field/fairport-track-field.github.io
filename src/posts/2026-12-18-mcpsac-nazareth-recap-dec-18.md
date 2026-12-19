@@ -367,8 +367,8 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 3 | Fairport A (Faber, Gerlach, Warner, Porray) | 3:54.07 |  |
-| 4 | Fairport B (Kurz 58.22, Reichman 61.99, Sirimongkhoun 60.02, King 59.15) | 3:59.38 |  |
+| 3 | Fairport A (Faber 58.67, Gerlach 59.67, Warner 60.19, Porray 55.53) | 3:54.07 |  |
+| 4 | Fairport B (Kurz 58.23, Reichman 61.99, Sirimongkhoun 60.02, King 59.15) | 3:59.38 |  |
 
 ### 4x800 Relay
 
