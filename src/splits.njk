@@ -1,0 +1,40 @@
+---
+layout: base.njk
+description: "Season-best relay splits for Fairport High School indoor track and field, boys and girls."
+title: Season-best relay splits
+permalink: /splits/
+---
+<div class="wrap">
+  <h1 class="page-title">Season-best relay splits</h1>
+  <p class="page-lede">{{ splits.note }} {{ splits.season }} season, updated {{ splits.updated }}.</p>
+
+  {% for leg in [["s200", "4x200 legs (200m)", "legs-200"], ["s400", "4x400 legs (400m)", "legs-400"], ["s800", "4x800 legs (800m)", "legs-800"]] %}
+  <section class="event" id="{{ leg[2] }}" aria-labelledby="h-{{ leg[2] }}">
+    <h2 class="event__title" id="h-{{ leg[2] }}">{{ leg[1] }}</h2>
+    <div class="event__lists">
+      {% for gender in ["girls", "boys"] %}
+        {% set list = splits[gender] | splitList(leg[0]) %}
+        <div class="toplist" data-gender="{{ gender }}">
+          <h3 class="toplist__title">{{ gender | capitalize }}</h3>
+          {% if list.length %}
+          <table class="toplist__table">
+            <thead class="visually-hidden"><tr><th scope="col">Rank</th><th scope="col">Athlete</th><th scope="col">Split</th></tr></thead>
+            <tbody>
+            {% for a in list %}
+              <tr>
+                <td class="toplist__rank">{{ loop.index }}</td>
+                <td class="toplist__who">{{ a.name }}</td>
+                <td class="toplist__mark">{{ a[leg[0]] }}</td>
+              </tr>
+            {% endfor %}
+            </tbody>
+          </table>
+          {% else %}
+            <p class="empty">No splits on file yet.</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>

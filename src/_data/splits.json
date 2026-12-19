@@ -1,0 +1,369 @@
+{
+  "season": "2026-27",
+  "updated": "2026-12-19",
+  "note": "Each athlete's best relay split this season. Relay splits use a running start, so they are faster than open times.",
+  "girls": [
+    {
+      "name": "Anna Blodgett",
+      "s200": "",
+      "s400": "60.32",
+      "s800": ""
+    },
+    {
+      "name": "Brenna Goss",
+      "s200": "26.77",
+      "s400": "61.46",
+      "s800": ""
+    },
+    {
+      "name": "Ty'Nique Edmunds",
+      "s200": "26.78",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Gabby Rause",
+      "s200": "25.90",
+      "s400": "61.34",
+      "s800": ""
+    },
+    {
+      "name": "Riley Vavrick",
+      "s200": "28.50",
+      "s400": "62.25",
+      "s800": ""
+    },
+    {
+      "name": "Courtney Leary",
+      "s200": "27.91",
+      "s400": "64.25",
+      "s800": ""
+    },
+    {
+      "name": "MaKayla George",
+      "s200": "26.61",
+      "s400": "63.89",
+      "s800": ""
+    },
+    {
+      "name": "Maryclaire Wirth",
+      "s200": "29.91",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Libby Klingensmith",
+      "s200": "",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Evie LaPointe",
+      "s200": "",
+      "s400": "64.49",
+      "s800": ""
+    },
+    {
+      "name": "Eliana Biehler",
+      "s200": "",
+      "s400": "61.02",
+      "s800": ""
+    },
+    {
+      "name": "Lucia Scott",
+      "s200": "",
+      "s400": "69.61",
+      "s800": ""
+    },
+    {
+      "name": "Jordan Kardys",
+      "s200": "",
+      "s400": "71.50",
+      "s800": ""
+    },
+    {
+      "name": "Lyla Stutz",
+      "s200": "",
+      "s400": "68.70",
+      "s800": ""
+    },
+    {
+      "name": "Alice Bokiba",
+      "s200": "",
+      "s400": "71.18",
+      "s800": ""
+    },
+    {
+      "name": "Avery Stevens",
+      "s200": "29.18",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Brianna Shelters",
+      "s200": "",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Janiyah Brown",
+      "s200": "",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Jami Brown",
+      "s200": "31.51",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Tessa Harrington",
+      "s200": "29.99",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Gabby Fiorito",
+      "s200": "27.89",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Hannah Denis",
+      "s200": "",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Sydney Birkland",
+      "s200": "",
+      "s400": "",
+      "s800": "2:37.31"
+    },
+    {
+      "name": "Evelyn Schug",
+      "s200": "",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Elise Weber",
+      "s200": "30.61",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Brianna Rando",
+      "s200": "",
+      "s400": "78.39",
+      "s800": ""
+    },
+    {
+      "name": "Madelyn Tobin",
+      "s200": "",
+      "s400": "82.08",
+      "s800": ""
+    },
+    {
+      "name": "Megan Denis",
+      "s200": "",
+      "s400": "",
+      "s800": "2:42.12"
+    },
+    {
+      "name": "Charlotte Monin",
+      "s200": "",
+      "s400": "",
+      "s800": "2:43.35"
+    },
+    {
+      "name": "Erica Willard",
+      "s200": "",
+      "s400": "",
+      "s800": "2:44.63"
+    }
+  ],
+  "boys": [
+    {
+      "name": "Devonte' Taggart",
+      "s200": "24.59",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Nate Supersad",
+      "s200": "23.32",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Austin Corwin",
+      "s200": "24.23",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Leith Steele",
+      "s200": "",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Anthony Bowen",
+      "s200": "23.51",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Jared Mulley",
+      "s200": "23.62",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "TJ Pasley",
+      "s200": "24.20",
+      "s400": "",
+      "s800": "2:12.92"
+    },
+    {
+      "name": "Ryan Balsamo",
+      "s200": "25.10",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Patrick Rinefierd",
+      "s200": "",
+      "s400": "",
+      "s800": "2:08.95"
+    },
+    {
+      "name": "Abraham Justice",
+      "s200": "",
+      "s400": "59.17",
+      "s800": ""
+    },
+    {
+      "name": "Parson Ainsworth",
+      "s200": "",
+      "s400": "58.50",
+      "s800": ""
+    },
+    {
+      "name": "Carmine Ondik",
+      "s200": "",
+      "s400": "56.74",
+      "s800": "2:14.44"
+    },
+    {
+      "name": "Hayden Ruder",
+      "s200": "",
+      "s400": "58.67",
+      "s800": "2:09.53"
+    },
+    {
+      "name": "Tobin Ruder",
+      "s200": "",
+      "s400": "",
+      "s800": "2:09.28"
+    },
+    {
+      "name": "Charlie Faber",
+      "s200": "",
+      "s400": "58.67",
+      "s800": ""
+    },
+    {
+      "name": "Jacob Pacer",
+      "s200": "",
+      "s400": "",
+      "s800": "2:06.12"
+    },
+    {
+      "name": "Jake VanDeVoorde",
+      "s200": "",
+      "s400": "",
+      "s800": "2:08.22"
+    },
+    {
+      "name": "Charlie Porray",
+      "s200": "25.22",
+      "s400": "55.53",
+      "s800": ""
+    },
+    {
+      "name": "Colin Deuel",
+      "s200": "25.94",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Tae'lor Lloyd",
+      "s200": "26.20",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Emmet Maidment-Foley",
+      "s200": "",
+      "s400": "58.69",
+      "s800": "2:16.35"
+    },
+    {
+      "name": "Brandon Green",
+      "s200": "",
+      "s400": "",
+      "s800": "2:21.99"
+    },
+    {
+      "name": "Malik Malcom",
+      "s200": "24.84",
+      "s400": "",
+      "s800": ""
+    },
+    {
+      "name": "Charles Kurz",
+      "s200": "",
+      "s400": "58.23",
+      "s800": ""
+    },
+    {
+      "name": "Gabe Gerlach",
+      "s200": "",
+      "s400": "59.67",
+      "s800": ""
+    },
+    {
+      "name": "Brayden Warner",
+      "s200": "",
+      "s400": "60.19",
+      "s800": ""
+    },
+    {
+      "name": "Souksanh Sirimongkhoun",
+      "s200": "",
+      "s400": "60.02",
+      "s800": ""
+    },
+    {
+      "name": "Zaven Reichman",
+      "s200": "",
+      "s400": "61.99",
+      "s800": ""
+    },
+    {
+      "name": "Zach King",
+      "s200": "",
+      "s400": "59.15",
+      "s800": ""
+    },
+    {
+      "name": "Michael Gorman",
+      "s200": "",
+      "s400": "",
+      "s800": "2:29.0"
+    }
+  ]
+}

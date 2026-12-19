@@ -30,6 +30,10 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData("buildDate", () => new Date().toISOString().slice(0, 10));
   eleventyConfig.addFilter("nextMeet", (meets, today) => meets.find((m) => (m.end_date || m.date) >= today) || null);
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
+  // Relay splits: athletes with a split at this distance, fastest first ("m:ss.xx" or "ss.xx").
+  const secs = (t) => { const p = String(t).split(":").map(Number); return p.length === 2 ? p[0] * 60 + p[1] : p[0]; };
+  eleventyConfig.addFilter("splitList", (arr, key) =>
+    (arr || []).filter((a) => a[key]).sort((a, b) => secs(a[key]) - secs(b[key])));
 
   eleventyConfig.addCollection("posts", (api) =>
     api.getFilteredByGlob("src/posts/*.md").sort((a, b) => b.date - a.date)
