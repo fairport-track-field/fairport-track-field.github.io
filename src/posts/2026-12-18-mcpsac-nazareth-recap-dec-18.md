@@ -10,6 +10,8 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 **Anthony Bowen moved up the all-time list.** His 300m PR of **36.21** (2nd overall) is now #5 in Fairport history. He also PR'd in the 55m (6.99).
 
+**Sophomore school record:** the boys' 4x400 of Charlie Faber (58.67), Gabe Gerlach (59.67), Brayden Warner (60.19) and Charlie Porray (55.53) ran **3:54.07**, a new Fairport sophomore record.
+
 **The girls' 4x400 "B" won in 4:06.06**, the #7 time in school history: Gabby Rause (61.34), Riley Vavrick (62.25), Eliana Biehler (61.02) and Brenna Goss (61.46).
 
 **Fairport swept the girls' 1000m:** Katie Poligone won with a PR of **3:15.01**, 8th grader Evie LaPointe was 2nd in her first 1000m (3:16.31), and Caitlin McElroy was 3rd with a PR (3:24.68).
@@ -367,7 +369,7 @@ Meet #3 at Nazareth brought **113 PRs and first marks** across the team (71 PRs 
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 3 | Fairport A (Faber 58.67, Gerlach 59.67, Warner 60.19, Porray 55.53) | 3:54.07 |  |
+| 3 | Fairport A (Faber 58.67, Gerlach 59.67, Warner 60.19, Porray 55.53) | 3:54.07 | **Sophomore school record** |
 | 4 | Fairport B (Kurz 58.23, Reichman 61.99, Sirimongkhoun 60.02, King 59.15) | 3:59.38 |  |
 
 ### 4x800 Relay
