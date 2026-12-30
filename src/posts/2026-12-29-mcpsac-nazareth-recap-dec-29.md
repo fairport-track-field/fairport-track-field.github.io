@@ -154,7 +154,7 @@ Meet #4 at Nazareth brought **96 PRs and first marks** across the team (76 PRs a
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport A | 4:17.66 |  |
+| 1 | Fairport A (LaPointe 64.94, DeMay 70.48, Biehler 61.49, Blodgett 60.76) | 4:17.66 |  |
 
 ### High Jump
 
@@ -327,7 +327,7 @@ Meet #4 at Nazareth brought **96 PRs and first marks** across the team (76 PRs a
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
 | 1 | Fairport A (Mulley 55.82, Malcom 55.95, Bowen 52.69, Pasley 56.39) | 3:40.83 |  |
-| 5 | Fairport B | 4:32.40 |  |
+| 5 | Fairport B (Teresi 69.80, Bracco 66.99, Vaisravanath 73.81, Egger 61.83) | 4:32.40 |  |
 
 ### 4x800 Relay
 
