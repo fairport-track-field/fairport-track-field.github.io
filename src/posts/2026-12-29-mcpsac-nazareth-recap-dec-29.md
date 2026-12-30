@@ -148,7 +148,7 @@ Meet #4 at Nazareth brought **96 PRs and first marks** across the team (76 PRs a
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport A | 1:48.06 |  |
+| 1 | Fairport A (George 26.40, Vavrick 26.83, Biehler 26.50, Stevens 28.27) | 1:48.06 |  |
 
 ### 4x400 Relay
 
@@ -320,13 +320,13 @@ Meet #4 at Nazareth brought **96 PRs and first marks** across the team (76 PRs a
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 2 | Fairport A | 1:44.84 |  |
+| 2 | Fairport A (Culver 26.20, Ainsworth 25.83, Kurz 26.52, Justice 25.80) | 1:44.84 |  |
 
 ### 4x400 Relay
 
 | Place | Athlete | Mark | |
 |---:|---|---:|---|
-| 1 | Fairport A | 3:40.83 |  |
+| 1 | Fairport A (Mulley 55.82, Malcom 55.95, Bowen 52.69, Pasley 56.39) | 3:40.83 |  |
 | 5 | Fairport B | 4:32.40 |  |
 
 ### 4x800 Relay
